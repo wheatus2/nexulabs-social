@@ -1,0 +1,5 @@
+Reel, four scenes. On-screen text in order:
+1. "On your website" / "They press send." / a giant button whose label changes from "Send" to "Sent".
+2. "In your CRM" / "It's already there." / a card: "New enquiry", "09:14", "Loft room", "Mr D. Okafor, Morpeth", "From your website form".
+3. A stage selector: "Enquiry", "Quoted", "Booked" (selected, ticked), "Job done" / "Same system" / "Quote it. Book it."
+4. "Website and CRM, built as one" / "See what we build at" / a button: "nexulabs.co.uk" / Nexulabs wordmark.
