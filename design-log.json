@@ -612,5 +612,22 @@
   "display_font": "Geist",
   "accent": "#D8F85A",
   "concept": "Website and CRM built as one, told with one family of giant interface parts on emerald. The website's Send key is pressed and Send becomes Sent; the enquiry card lands in the CRM; the stage selector drops from Quoted to Booked with a lime tick; then the lime address key with its arrow. Emerald, ink, paper white and one lime; Geist, the typeface of our own website."
+ },
+ {
+  "id": "2026-12-18-2106-this-shop-isnt-real",
+  "format": "story",
+  "composition": [
+   "two-line-serif-statement-top-left-over-one-pistachio-tub-lid-seen-from-above-so-large-it-runs-off-both-sides-and-the-bottom-its-wordmark-and-wave-whole",
+   "one-line-statement-over-a-cream-lid-with-a-stamp-card-laid-on-its-rim-and-a-larger-pink-lid-overlapping-it-lower-right",
+   "wordmark-statement-and-call-to-action-line-top-left-over-one-raspberry-lid-printed-your-name-in-cream-lying-on-a-cream-and-a-pistachio-lid-that-run-off-the-bottom-corners"
+  ],
+  "background": [
+   "#2A1811",
+   "#2A1811",
+   "#2A1811"
+  ],
+  "display_font": "Instrument",
+  "accent": "#C4DE98",
+  "concept": "Concept branding for a made-up gelato shop (Cullerby Gelato, Tynemouth), shown as its printed paper tub lids seen from above on a dark chocolate table under one light from the top left. All drawn in SVG (art/build.py), no 3D and no photo. One pistachio lid, huge: this shop isn't real. Then a cream lid, a pink lid and a stamp card, all carrying one wordmark and one wave: the brand is. Then a raspberry lid on top of the stack, printed Your name, Your town, Your colours in the same lettering: your turn. Chocolate, pistachio, cream, one pink and one raspberry; Instrument Serif headlines, Space Grotesk small type, a Fraunces italic wordmark for the made-up shop."
  }
 ]

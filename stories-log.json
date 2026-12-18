@@ -1386,5 +1386,56 @@
   "media_ids": [],
   "status": "not published",
   "sources": "PLAYBOOK.md only (nexulabs.co.uk not returned by search)"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "17:47 (the run fired at 21:06 UTC, published 21:22 UTC)",
+  "id": "2026-12-18-2106-this-shop-isnt-real",
+  "folder": "posts/stories/2026-12-18-2106-this-shop-isnt-real",
+  "type": "concept branding",
+  "category": "Logos and branding",
+  "content_type": "promotional",
+  "service": "branding",
+  "cta": "call",
+  "offer": "none",
+  "topic": "Concept branding for a made-up gelato shop (Cullerby Gelato, Tynemouth) on its printed tub lids. This shop isn't real. (one pistachio lid, huge) / The brand is. (a cream lid, a pink lid and a stamp card, one wordmark and one wave) / Your turn. Book a call at nexulabs.co.uk (a raspberry lid printed Your name, Your town, Your colours).",
+  "renderer": "studio",
+  "compositions": [
+   "two-line-serif-statement-top-left-over-one-pistachio-tub-lid-seen-from-above-so-large-it-runs-off-both-sides-and-the-bottom-its-wordmark-and-wave-whole",
+   "one-line-statement-over-a-cream-lid-with-a-stamp-card-laid-on-its-rim-and-a-larger-pink-lid-overlapping-it-lower-right",
+   "wordmark-statement-and-call-to-action-line-top-left-over-one-raspberry-lid-printed-your-name-in-cream-lying-on-a-cream-and-a-pistachio-lid-that-run-off-the-bottom-corners"
+  ],
+  "palette": [
+   "#2A1811",
+   "#C4DE98",
+   "#F5EEDC",
+   "#EFB3C2",
+   "#C2254F"
+  ],
+  "typeface": "Instrument",
+  "design_review": {
+   "score": 7.5,
+   "rounds": [
+    7,
+    7.5
+   ],
+   "frames": [
+    8.5,
+    7,
+    7.5
+   ],
+   "pass_mark": 7,
+   "result": "passed",
+   "notes": "Round 1 (7): frame 3 (a cream lid printed with the Nexulabs wordmark) called marginally basic, so it was redesigned as a raspberry lid printed Your name on a stack. Round 2 (7.5): no frame called basic; weakest frame 2 (a flat paddle, too many objects, near-touches). Fixed after the review and not reviewed again: paddle and the unprinted lid removed from frame 2, lids and card moved clear of each other's lettering, stamps centred on their rings, headline leading opened, the pale line on the raspberry lid toned down."
+  },
+  "frames": 3,
+  "media_ids": [
+   "18114978761611373",
+   "18663208633057985",
+   "18427028524080404"
+  ],
+  "sources": "PLAYBOOK.md only (nexulabs.co.uk not returned by two searches)",
+  "highlight_cover": "none needed (branding cover already published)",
+  "status": "published"
  }
 ]
