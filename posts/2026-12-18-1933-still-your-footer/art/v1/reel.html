@@ -1,0 +1,107 @@
+<style>
+/* The free website review as review pins. Pieces of one made-up, tired website (Pennyrake Joinery) as white sheets with serif type
+   on lilac; our red numbered pin lands on each: the footer year, the welcome headline, the Submit button. Then the three pins on
+   their own, then the pin on our address. Their site speaks in DM Serif; we speak in Inter Tight.
+   Sheets and pins are data-ui; real word counts per scene: 3, 3, 3, 7, 5. */
+.scene{overflow:hidden;visibility:hidden;color:#17122B;
+  background:radial-gradient(1500px 1500px at 18% 8%,#D3C8FF 0%,#C1B1FF 52%,#AE9CF6 100%);
+  animation:nxIn .01s linear var(--t0) both,nxOut .01s linear var(--t1) forwards,sv calc(var(--t1) - var(--t0) + .02s) linear var(--t0)}
+@keyframes sv{0%,100%{visibility:visible}}
+.h{position:absolute;left:66px;top:262px;font:800 150px/.94 InterTight;letter-spacing:-.022em;white-space:nowrap;color:#17122B}
+.k{position:absolute;left:72px;font:600 50px/1 InterTight;letter-spacing:-.015em;white-space:nowrap}
+.sheet{position:absolute;background:linear-gradient(180deg,#FFFFFF,#F6F3FB);transform-origin:0 0;font-family:DMSerif;color:#1B1726;
+  box-shadow:0 0 0 2px rgba(60,40,130,.10),0 6px 10px rgba(50,30,120,.18),0 34px 60px rgba(50,30,120,.26),0 90px 130px -30px rgba(40,20,110,.42)}
+.sheet .sm{position:absolute;font:400 46px/1 DMSerif;color:#77718A;white-space:nowrap}
+.sheet .rule{position:absolute;height:3px;background:#DDD8E8}
+.mark{position:absolute;white-space:nowrap}
+.mark:after{content:"";position:absolute;border:9px solid #EE1C3C;border-radius:20px;inset:var(--in,-10px -30px -14px -30px);
+  animation:ring .45s cubic-bezier(.2,1.3,.4,1) calc(var(--t0) + var(--at,1.2s)) both}
+@keyframes ring{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+.pin{position:absolute;width:210px;height:210px;border-radius:50% 50% 10px 50%;border:12px solid #fff;z-index:3;
+  background:linear-gradient(160deg,#FF3552,#E3122F);color:#fff;font:800 120px/182px InterTight;text-align:center;letter-spacing:-.02em;
+  box-shadow:0 0 0 2px rgba(80,0,20,.18),0 5px 7px rgba(60,0,30,.28),0 22px 30px rgba(60,10,60,.30),0 50px 60px -16px rgba(50,10,80,.40);
+  transform-origin:100% 100%;animation:pin .5s cubic-bezier(.3,1.55,.45,1) calc(var(--t0) + var(--at,1.2s) + .16s) both}
+@keyframes pin{from{transform:scale(0) rotate(30deg)}to{transform:none}}
+.drift{animation:drift 3.4s linear var(--t0) both}
+@keyframes drift{from{transform:var(--r,none) translateY(26px)}to{transform:var(--r,none) translateY(0)}}
+
+/* 1: the foot of the page, running off left, right and bottom */
+.s1 .sheet{left:-90px;top:735px;width:1320px;height:1500px;--r:rotate(-4deg);transform:rotate(-4deg)}
+.s1 .rule{display:none}
+/*S1M*/.s1 .mark{left:196px;top:200px;font:400 290px/1 DMSerif;letter-spacing:-.012em}
+.s1 .sm{left:172px;top:590px}
+.s1 .pin{right:-30px;top:-214px}
+.s1 .mark:after{inset:-4px -30px -30px -30px}
+
+/* 2: the top left corner of the homepage, running off right and bottom */
+.s2 .sheet{left:72px;top:660px;width:1200px;height:1500px;border-radius:30px 0 0 0}
+.s2 .nm{left:76px;top:66px;color:#1B1726}
+.s2 .rule{display:none}
+.s2 .mark{left:76px;top:262px;font:400 205px/.95 DMSerif;letter-spacing:-.012em;white-space:normal}
+.s2 .mark:after{inset:-22px -32px -30px -32px}
+.s2 .pin{right:-32px;top:-232px}
+
+/* 3: the end of the contact form at the top, type under it */
+.s3 .h{top:1238px}
+.s3 .sheet{left:-90px;top:-240px;width:1320px;height:1330px;--r:rotate(3deg);transform:rotate(3deg)}
+.s3 .sm{left:176px;top:520px}
+.s3 .box{position:absolute;left:170px;top:590px;width:520px;height:210px;border:3px solid #BDB7CC;border-radius:6px;background:#fff}
+.s3 .mark{left:196px;top:936px;width:760px;height:280px;border-radius:12px;font:400 188px/262px DMSerif;text-align:center;
+  background:linear-gradient(#F1EFF6,#D9D4E4);box-shadow:inset 0 0 0 3px #A6A0B8,inset 0 5px 0 #fff}
+.s3 .mark:after{inset:-26px -26px -26px -26px;border-radius:28px}
+.s3 .pin{right:-26px;top:-236px}
+
+/* 4: the three pins on their own */
+.s4 .pin{width:360px;height:360px;border-width:21px;border-radius:50% 50% 18px 50%;font:800 206px/310px InterTight;--at:.15s}
+.s4 .p1{left:72px;top:250px}.s4 .p2{left:360px;top:440px;--at:.4s}.s4 .p3{left:648px;top:630px;--at:.65s}
+.s4 .k{top:1070px}.s4 .h{top:1148px}
+
+/* 5: the pin on our address */
+.s5 .sheet{left:-90px;top:690px;width:1320px;height:440px;--r:rotate(3deg);transform:rotate(3deg);font-family:InterTight}
+.s5 .mark{left:196px;top:170px;font:800 118px/1 InterTight;letter-spacing:-.025em;--at:1.1s}
+.s5 .mark:after{inset:-22px -30px -30px -30px}
+.s5 .pin{right:-30px;top:-232px}
+.s5 .pin svg{position:absolute;inset:0;width:100%;height:100%}
+.s5 .logo{position:absolute;left:72px;top:1300px}.s5 .logo .nx-logo{height:92px}
+</style>
+
+<section class="scene s1" data-dur="3.2">
+  <div class="h up" style="--d:.05s">Still your<br>footer?</div>
+  <div class="sheet drift" data-ui>
+    <div class="rule"></div>
+    <div class="mark">&copy; 2019<div class="pin">1</div></div>
+    <div class="sm">Pennyrake Joinery Ltd. All rights reserved.</div>
+  </div>
+</section>
+
+<section class="scene s2" data-dur="3.2">
+  <div class="h up" style="--d:.05s">Still your<br>headline?</div>
+  <div class="sheet drift" data-ui>
+    <div class="sm nm">Pennyrake Joinery</div>
+    <div class="rule"></div>
+    <div class="mark">Welcome<br>to our<br>website<div class="pin">2</div></div>
+  </div>
+</section>
+
+<section class="scene s3" data-dur="3.2">
+  <div class="sheet drift" data-ui>
+    <div class="sm">Your message</div>
+    <div class="box"></div>
+    <div class="mark">Submit<div class="pin">3</div></div>
+  </div>
+  <div class="h up" style="--d:.05s">Still your<br>button?</div>
+</section>
+
+<section class="scene s4" data-dur="3.4">
+  <div data-ui><div class="pin p1">1</div><div class="pin p2">2</div><div class="pin p3">3</div></div>
+  <div class="k up" style="--d:.7s">Free website review</div>
+  <div class="h up" style="--d:.78s">Three things<br>we&rsquo;d change.</div>
+</section>
+
+<section class="scene s5" data-dur="4.2">
+  <div class="h up" style="--d:.05s">Book a<br>call at</div>
+  <div class="sheet drift" data-ui>
+    <div class="mark">nexulabs.co.uk<div class="pin"><svg viewBox="0 0 186 186"><path d="M58 96 L84 122 L132 66" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  </div>
+  <div class="logo fadein" style="--d:.9s"><!--logo:#17122B,#EE1C3C--></div>
+</section>

@@ -2334,5 +2334,57 @@
   "instagram_media_id": "17902346559611013",
   "permalink": "https://www.instagram.com/reel/DgvlH8EBKYA/",
   "facebook_post_id": "1222484583950812"
+ },
+ {
+  "id": "2026-12-18-1933-still-your-footer",
+  "date": "2026-12-18",
+  "slot": "19:33 (run started 21:07 UK time, held about 21:45)",
+  "format": "reel",
+  "status": "not published",
+  "renderer": "studio",
+  "content_type": "problem-solution",
+  "service": "websites",
+  "cta": "call",
+  "offer": "review",
+  "photo": null,
+  "topic": "Free website review: three pieces of a made-up tired website (Pennyrake Joinery), each flagged with a red numbered pin. Still your footer? (© 2019) / Still your headline? (Welcome to our website) / Still your button? (Submit) / Free website review: three things we'd change. Ends on Book a call at nexulabs.co.uk.",
+  "concept": "The free website review as review pins. Pieces of one made-up, tired website (Pennyrake Joinery) as white sheets with serif type on lilac, and our red numbered pin landing on each: the footer year, the welcome headline, the Submit button. Then the three pins on their own, then a ticked pin on our address. Their site speaks in DM Serif, we speak in Inter Tight. Lilac, ink, white and one red.",
+  "compositions": [
+   "two-line-question-top-left-over-the-foot-of-a-white-web-page-tilted-and-running-off-three-edges-with-a-giant-serif-copyright-year-ringed-in-red-and-a-numbered-review-pin-on-the-ring",
+   "two-line-question-top-left-over-the-top-left-corner-of-a-homepage-running-off-the-right-and-bottom-its-three-line-serif-welcome-ringed-with-pin-two",
+   "the-end-of-a-contact-form-tilted-down-from-the-top-edge-with-a-dated-submit-button-ringed-with-pin-three-over-a-two-line-question-below",
+   "three-giant-numbered-red-pins-stepping-down-from-top-left-to-right-over-a-kicker-and-two-line-offer",
+   "two-line-call-to-action-over-a-tilted-white-band-carrying-the-web-address-ringed-with-a-ticked-pin-and-the-wordmark-under-it"
+  ],
+  "palette": [
+   "#C1B1FF",
+   "#17122B",
+   "#FFFFFF",
+   "#EE1C3C"
+  ],
+  "typeface": "InterTight",
+  "design_review": {
+   "scores": [
+    6.5,
+    6
+   ],
+   "rounds": 2,
+   "score": 6,
+   "frames": [
+    7,
+    6.5,
+    6.5,
+    5.5,
+    6
+   ],
+   "pass_mark": 7,
+   "result": "held",
+   "weakest": "scene 4 (the payoff) both times, called basic in round 1 (three pins on a gradient); rebuilt as three flagged cards and called scattered in round 2, where the end card was called basic. Notes in HELD.md."
+  },
+  "fact_check": "not run (held at the design review)",
+  "sources": "PLAYBOOK.md only; nexulabs.co.uk was not returned by two web searches",
+  "instagram_media_id": null,
+  "permalink": null,
+  "facebook_post_id": null
  }
 ]
