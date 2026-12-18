@@ -1,0 +1,72 @@
+<style>
+.frame{background:#2A1811}
+.bg{position:absolute;inset:0;background:radial-gradient(1500px 1300px at 250px 420px,#4A2C1F 0%,#2F1B13 52%,#1F110B 100%)}
+.wood{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:soft-light;opacity:.12}
+.art{position:absolute;inset:0;width:1080px;height:1920px}
+.note{position:absolute;left:72px;top:286px;font:500 34px/1 Grotesk;letter-spacing:.01em;color:#C4DE98;white-space:nowrap}
+.cta{position:absolute;left:72px;top:590px;font:500 60px/1 Grotesk;letter-spacing:-.01em;color:#F5EEDC;white-space:nowrap}
+.cta b{font-weight:700;color:#C4DE98}
+.lg{position:absolute;left:72px;top:284px}.lg .nx-logo{height:40px}
+h1{position:absolute;left:70px;top:340px;font:400 196px/.97 Instrument;letter-spacing:-.022em;color:#F5EEDC;white-space:nowrap}
+</style>
+<svg width="0" height="0" style="position:absolute"><defs>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8 .6" numOctaves="3" seed="11"/><feColorMatrix values="0 0 0 0 .22  0 0 0 0 .16  0 0 0 0 .1  0 0 0 .8 -.26"/></filter>
+<filter id="fibre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .22" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 -.2"/></filter>
+<filter id="ink" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/></filter>
+<filter id="stamp" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".07" numOctaves="3" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3.2 2.25" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="s"/><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="1" seed="2" result="f"/><feDisplacementMap in="s" in2="f" scale="3"/></filter>
+<filter id="b8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="b16"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="b60" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+<linearGradient id="rimL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".34"/></linearGradient>
+<linearGradient id="stepL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".42"/><stop offset=".5" stop-color="#000" stop-opacity=".05"/><stop offset=".6" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/></linearGradient>
+<radialGradient id="faceL" cx=".3" cy=".24" r=".95"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></radialGradient>
+</defs></svg>
+<div class="bg"></div><svg class="wood"><rect width="100%" height="100%" filter="url(#fibre)"/></svg><svg class="art" viewBox="0 0 1080 1920" data-ui data-bleed>
+<g transform="translate(372 930)">
+ <circle cx="70.0" cy="96.0" r="295.5" fill="#0D0603" opacity=".62" filter="url(#b60)"/>
+ <circle cx="16.0" cy="22.0" r="300" fill="#0D0603" opacity=".6" filter="url(#b16)"/>
+ <circle cx="5.0" cy="7.0" r="300" fill="#0D0603" opacity=".55" filter="url(#b8)"/>
+ <clipPath id="c3"><circle r="300"/></clipPath><clipPath id="ci3"><circle r="281.4"/></clipPath>
+ <circle r="300" fill="#F5EEDC"/>
+ <g clip-path="url(#ci3)">
+  <circle r="281.4" fill="none" stroke="#1a0d06" stroke-opacity=".5" stroke-width="24.180000000000003" transform="translate(9.3 11.532)" filter="url(#b16)"/>
+  <circle r="281.4" fill="none" stroke="#1a0d06" stroke-opacity=".38" stroke-width="6.324000000000001" transform="translate(2.232 2.79)" filter="url(#b8)" opacity=".8"/>
+  <g transform="rotate(-8)" style="mix-blend-mode:multiply"><path id="p4" d="M-222.0 0 A222.0 222.0 0 0 1 222.0 0" fill="none"/><text font-family="Arch" font-weight="700" font-size="21.000000000000004" letter-spacing="6.0" fill="#2A1811" text-anchor="middle"><textPath href="#p4" startOffset="50%">TYNEMOUTH SEAFRONT</textPath></text><text x="0" y="21.000000000000004" text-anchor="middle" font-family="Fraun" font-style="italic" font-weight="600" font-size="87.0" letter-spacing="-1.74" fill="#2A1811">Cullerby</text><path d="M-120.0 60.0 Q-108.0 50.4 -96.0 60.0 T-72.0 60.0 Q-60.0 50.4 -48.0 60.0 T-24.0 60.0 Q-12.0 50.4 0.0 60.0 T24.0 60.0 Q36.0 50.4 48.0 60.0 T72.0 60.0 Q84.0 50.4 96.0 60.0 T120.0 60.0" fill="none" stroke="#C2254F" stroke-width="8.4" stroke-linecap="round"/><text x="0" y="122.99999999999999" text-anchor="middle" font-family="Arch" font-weight="700" font-size="26.4" letter-spacing="6.0" fill="#2A1811">FIOR DI LATTE</text></g>
+ </g>
+ <circle r="300" fill="url(#faceL)"/>
+ <circle r="290.7" fill="none" stroke="url(#rimL)" stroke-width="18.6"/>
+ <circle r="290.7" fill="none" stroke="#000" stroke-opacity=".07" stroke-width="14.880000000000003" stroke-dasharray="6.088406562657019 6.088406562657019"/>
+ <circle r="281.4" fill="none" stroke="url(#stepL)" stroke-opacity="1.0" stroke-width="3"/>
+ <circle r="298.8" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+ <rect x="-300" y="-300" width="600" height="600" clip-path="url(#c3)" filter="url(#grain)" style="mix-blend-mode:multiply" opacity=".5"/>
+</g><g transform="translate(606 604) scale(.86)"><g transform="translate(0 0) rotate(7)">
+ <rect width="470" height="300" rx="14" fill="#0D0603" opacity=".5" filter="url(#b16)" transform="rotate(-7) translate(14 20) rotate(7)"/>
+ <rect width="470" height="300" rx="14" fill="#0D0603" opacity=".6" filter="url(#b8)" transform="rotate(-7) translate(4 6) rotate(7)"/>
+ <clipPath id="k5"><rect width="470" height="300" rx="14"/></clipPath>
+ <rect width="470" height="300" rx="14" fill="#F5EEDC"/>
+ <g style="mix-blend-mode:multiply">
+  <text x="36" y="92" font-family="Fraun" font-style="italic" font-weight="600" font-size="76" letter-spacing="-1.5" fill="#2A1811">Cullerby</text>
+  <circle cx="70" cy="176" r="31" fill="none" stroke="#2A1811" stroke-opacity=".5" stroke-width="2.5"/><g transform="translate(70 176) rotate(-14)" opacity="0.96"><circle r="32.5" fill="#C2254F"/><path d="M-16 2 q4 -8 8 0 t8 0 t8 0 t8 0" fill="none" stroke="#F5EEDC" stroke-width="4.5" stroke-linecap="round"/></g><circle cx="180" cy="176" r="31" fill="none" stroke="#2A1811" stroke-opacity=".5" stroke-width="2.5"/><g transform="translate(180 176) rotate(9)" opacity="0.88"><circle r="32.5" fill="#C2254F"/><path d="M-16 2 q4 -8 8 0 t8 0 t8 0 t8 0" fill="none" stroke="#F5EEDC" stroke-width="4.5" stroke-linecap="round"/></g><circle cx="290" cy="176" r="31" fill="none" stroke="#2A1811" stroke-opacity=".5" stroke-width="2.5"/><g transform="translate(290 176) rotate(-5)" opacity="0.93"><circle r="32.5" fill="#C2254F"/><path d="M-16 2 q4 -8 8 0 t8 0 t8 0 t8 0" fill="none" stroke="#F5EEDC" stroke-width="4.5" stroke-linecap="round"/></g><circle cx="400" cy="176" r="31" fill="none" stroke="#2A1811" stroke-opacity=".5" stroke-width="2.5"/><circle cx="70" cy="260" r="31" fill="none" stroke="#2A1811" stroke-opacity=".5" stroke-width="2.5"/><circle cx="180" cy="260" r="31" fill="none" stroke="#2A1811" stroke-opacity=".5" stroke-width="2.5"/><circle cx="290" cy="260" r="31" fill="none" stroke="#2A1811" stroke-opacity=".5" stroke-width="2.5"/><circle cx="400" cy="260" r="31" fill="none" stroke="#2A1811" stroke-opacity=".5" stroke-width="2.5"/>
+ </g>
+ <rect width="470" height="300" rx="14" fill="url(#faceL)"/>
+ <rect x="1" y="1" width="468" height="298" rx="13" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+ <rect width="470" height="300" clip-path="url(#k5)" filter="url(#grain)" style="mix-blend-mode:multiply" opacity=".5"/>
+</g></g>
+<g transform="translate(678 1400)">
+ <circle cx="70.0" cy="96.0" r="325.05" fill="#0D0603" opacity=".62" filter="url(#b60)"/>
+ <circle cx="16.0" cy="22.0" r="330" fill="#0D0603" opacity=".6" filter="url(#b16)"/>
+ <circle cx="5.0" cy="7.0" r="330" fill="#0D0603" opacity=".55" filter="url(#b8)"/>
+ <clipPath id="c6"><circle r="330"/></clipPath><clipPath id="ci6"><circle r="309.54"/></clipPath>
+ <circle r="330" fill="#EFB3C2"/>
+ <g clip-path="url(#ci6)">
+  <circle r="309.54" fill="none" stroke="#1a0d06" stroke-opacity=".5" stroke-width="26.598000000000003" transform="translate(10.23 12.6852)" filter="url(#b16)"/>
+  <circle r="309.54" fill="none" stroke="#1a0d06" stroke-opacity=".38" stroke-width="6.9564" transform="translate(2.4552 3.069)" filter="url(#b8)" opacity=".8"/>
+  <g transform="rotate(6)" style="mix-blend-mode:multiply"><path id="p7" d="M-244.2 0 A244.2 244.2 0 0 1 244.2 0" fill="none"/><text font-family="Arch" font-weight="700" font-size="23.1" letter-spacing="6.6000000000000005" fill="#2A1811" text-anchor="middle"><textPath href="#p7" startOffset="50%">TYNEMOUTH SEAFRONT</textPath></text><text x="0" y="23.1" text-anchor="middle" font-family="Fraun" font-style="italic" font-weight="600" font-size="95.69999999999999" letter-spacing="-1.9139999999999997" fill="#2A1811">Cullerby</text><path d="M-132.0 66.0 Q-118.8 55.44 -105.6 66.0 T-79.2 66.0 Q-66.0 55.44 -52.800000000000004 66.0 T-26.400000000000006 66.0 Q-13.200000000000006 55.44 -7.105427357601002e-15 66.0 T26.39999999999999 66.0 Q39.59999999999998 55.44 52.799999999999976 66.0 T79.19999999999997 66.0 Q92.39999999999999 55.44 105.6 66.0 T132.0 66.0" fill="none" stroke="#F5EEDC" stroke-width="9.24" stroke-linecap="round"/><text x="0" y="135.29999999999998" text-anchor="middle" font-family="Arch" font-weight="700" font-size="29.04" letter-spacing="6.6000000000000005" fill="#2A1811">RASPBERRY RIPPLE</text></g>
+ </g>
+ <circle r="330" fill="url(#faceL)"/>
+ <circle r="319.77" fill="none" stroke="url(#rimL)" stroke-width="20.46"/>
+ <circle r="319.77" fill="none" stroke="#000" stroke-opacity=".07" stroke-width="16.368000000000002" stroke-dasharray="6.69724721892272 6.69724721892272"/>
+ <circle r="309.54" fill="none" stroke="url(#stepL)" stroke-opacity="1.0" stroke-width="3"/>
+ <circle r="328.8" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+ <rect x="-330" y="-330" width="660" height="660" clip-path="url(#c6)" filter="url(#grain)" style="mix-blend-mode:multiply" opacity=".5"/>
+</g></svg><p class="note">Concept for a made-up business</p><h1>The brand is.</h1><!--grain:0.05-->
