@@ -629,5 +629,22 @@
   "display_font": "Instrument",
   "accent": "#C4DE98",
   "concept": "Concept branding for a made-up gelato shop (Cullerby Gelato, Tynemouth), shown as its printed paper tub lids seen from above on a dark chocolate table under one light from the top left. All drawn in SVG (art/build.py), no 3D and no photo. One pistachio lid, huge: this shop isn't real. Then a cream lid, a pink lid and a stamp card, all carrying one wordmark and one wave: the brand is. Then a raspberry lid on top of the stack, printed Your name, Your town, Your colours in the same lettering: your turn. Chocolate, pistachio, cream, one pink and one raspberry; Instrument Serif headlines, Space Grotesk small type, a Fraunces italic wordmark for the made-up shop."
+ },
+ {
+  "id": "2026-12-19-1933-hello-my-name-is",
+  "format": "feed",
+  "composition": [
+   "two-line-headline-top-left-over-one-whole-hello-my-name-is-sticker-lying-on-a-pink-table-seen-from-the-front-left-a-web-address-written-on-it-in-marker-and-its-far-right-corner-curled-up-with-a-shadow",
+   "two-line-headline-top-left-over-a-second-sticker-with-an-email-address-going-down-in-front-of-the-first-its-right-end-still-in-the-air-and-running-off-the-right-edge",
+   "two-line-headline-and-a-call-to-action-line-top-left-over-a-row-of-three-stickers-receding-out-of-focus-from-the-sharp-front-one-which-carries-the-wordmark-and-runs-off-both-sides-and-the-bottom"
+  ],
+  "background": [
+   "#F7ABC6",
+   "#F7ABC6",
+   "#F7ABC6"
+  ],
+  "display_font": "Arch",
+  "accent": "#2233B4",
+  "concept": "Domains, email and hosting as 'HELLO my name is' stickers on a chalk-pink table, rendered in 3D (Blender, art/scene.py) under one low sun from the top left and shot from the front left three ways, a sticker added each time. The print is our own (art/print.py) and the marker handwriting is drawn for this post, no font (art/hand.py). One sticker, yourname.co.uk written on it, a corner not yet pressed down: first, the name. A second going down in front, hello@yourname.co.uk, one end still in the air: then the email. Then a third in front of both, sharp, with the Nexulabs wordmark as the name: we do both, and hosting. Chalk pink, one cobalt blue, paper white and black marker; Archivo. An earlier flat SVG version (art/v1) scored 6."
  }
 ]
