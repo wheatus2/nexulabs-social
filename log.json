@@ -2435,5 +2435,55 @@
   "instagram_media_id": "18115375697461039",
   "permalink": "https://www.instagram.com/p/DhJipC2nM5c/",
   "facebook_post_id": "1484176674771345_122122524279544005"
+ },
+ {
+  "id": "2026-12-25-1933-you-say-jobs",
+  "date": "2026-12-25",
+  "slot": "19:33 (run started 00:35 UK time on 26 Dec, held about 01:40)",
+  "format": "reel",
+  "status": "not published",
+  "renderer": "studio",
+  "content_type": "promotional",
+  "service": "crm",
+  "cta": "call",
+  "offer": "none",
+  "photo": null,
+  "topic": "Custom CRM in your own words. Your CRM says Deals. / You say Jobs. / So we build yours in your words (Leads, Proposals, Meetings retyped as Enquiries, Quotes, Bookings) / Or whatever you call them (Cuts, Walks, Bakes, Stays) / We build custom CRM systems. Book a call at nexulabs.co.uk. The menu and the business on it (Harbottle Kitchens) are made up.",
+  "concept": "A custom CRM in your own words, told with a text caret. One made-up CRM menu on graphite, built with depth, and a caret that renames it: Deals becomes Jobs on one giant menu row; the whole menu is retyped row by row (Leads, Proposals, Meetings to Enquiries, Quotes, Bookings); the row is retyped trade by trade (Cuts, Walks, Bakes, Stays); then the finished menu under our wordmark and Book a call with the address selected. Graphite, warm white, one ice blue; Space Grotesk. Round 1 (type only) is in art/v1.",
+  "compositions": [
+   "two-line-headline-top-left-over-one-giant-focused-menu-row-tilted-and-bleeding-off-the-right-edge-its-word-deals-selected-in-ice-blue-and-retyped-as-jobs",
+   "a-whole-crm-menu-panel-turned-in-perspective-four-giant-rows-with-count-badges-each-old-word-selected-and-retyped-in-place-over-a-two-line-headline-below",
+   "the-right-hand-end-of-the-same-giant-row-tilted-down-from-the-left-edge-with-an-ice-blue-ring-its-word-retyped-trade-by-trade-over-a-two-line-headline",
+   "kicker-and-two-line-call-to-action-with-the-web-address-selected-in-ice-blue-over-the-finished-menu-panel-in-perspective-carrying-the-wordmark-as-its-header"
+  ],
+  "palette": [
+   "#15171B",
+   "#F2F0EA",
+   "#9ED4FF",
+   "#22262E"
+  ],
+  "typeface": "Grotesk",
+  "design_review": {
+   "scores": [
+    6,
+    6
+   ],
+   "rounds": 2,
+   "score": 6,
+   "frames": [
+    6.5,
+    7,
+    6,
+    5
+   ],
+   "pass_mark": 7,
+   "result": "held",
+   "weakest": "round 1 (giant type only on a flat dark field, 6): the end card, called basic. Redesigned around a made-up CRM menu panel with depth. Round 2 (6): the closing scene again (5, crowded, highlight near the panel, panel under the caption band), and the single giant row under a headline called basic. Notes in HELD.md."
+  },
+  "fact_check": "not run (held at the design review)",
+  "sources": "PLAYBOOK.md only; nexulabs.co.uk was not returned by two web searches",
+  "instagram_media_id": null,
+  "permalink": null,
+  "facebook_post_id": null
  }
 ]
